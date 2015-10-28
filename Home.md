@@ -11,4 +11,10 @@ Texturen:
 * Animationen sind grundsätzlich in ein und der selben Texturdatei (ähnlich wie bei RPG-Maker)
 * statische Texturen sind keine Richtlinien hinterlegt
 
+Installationshinweise:
+* Visual Studio 2015 Enterprise (Professional ist minimum)
+* GitHub VS plugin
+* Mono Enviroment
+* MonoGame
+
 Fügt was hinzu wenn ich was vergessen habe oder euch was nicht gefällt
