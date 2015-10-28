@@ -16,6 +16,7 @@ Installationshinweise:
 * GitHub VS plugin
 * Mono Enviroment
 * MonoGame
+* IronPython
 * PTVS (https://github.com/Microsoft/PTVS/releases nicht nötig aber nett)
 
 Fügt was hinzu wenn ich was vergessen habe oder euch was nicht gefällt
