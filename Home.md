@@ -14,9 +14,9 @@ Texturen:
 Installationshinweise:
 * Visual Studio 2015 Enterprise (Professional ist minimum)
 * GitHub VS plugin
-* Mono Enviroment
-* MonoGame
-* IronPython
+* Mono Enviroment (http://www.mono-project.com/download/)
+* MonoGame (http://www.monogame.net/2015/04/29/monogame-3-4/)
+* IronPython (http://ironpython.codeplex.com/releases/view/169382)
 * PTVS (https://github.com/Microsoft/PTVS/releases nicht nötig aber nett)
 
 Fügt was hinzu wenn ich was vergessen habe oder euch was nicht gefällt
